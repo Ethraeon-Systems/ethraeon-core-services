@@ -2,6 +2,8 @@
 
 A public service layer.
 
+Edition ETH_10, updated 2026-12-17. 79 technical specifications, 79 provisional applications, 10 families.
+
 ## ETHRAEON Systems
 
 API contracts, SDK interfaces, public orchestration scaffolds and observability templates.
