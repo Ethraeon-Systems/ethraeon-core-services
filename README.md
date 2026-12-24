@@ -25,6 +25,7 @@ We provide software subscriptions, system licensing, and custom co-developed sol
 ## Deployment and Enterprise Integration
 
 Deploy ETHRAEON within our cloud, on-premises, or inside air-gapped environments.
+Installation on your own servers and air-gapped environments are set up with you, by agreement.
 We offer complete white-label software, enterprise integration, and specialized cloud engineering.
 
 ## Get Started
@@ -36,6 +37,8 @@ contact@ethraeon.systems
 
 `PUBLIC_SERVICE_SCOPE.yaml` sets the four service domains and the platform targets. Service code is added here component by component, each after clearance for public release.
 
+No service code is published here yet.
+
 | Service domain | Coverage |
 |---|---|
 | `api_contracts` | request and response schemas, interface definitions |
@@ -44,6 +47,21 @@ contact@ethraeon.systems
 | `observability_templates` | CI/CD and monitoring templates |
 
 Platforms: web, iOS, Android, macOS, Windows, Linux, SaaS.
+
+## Working example
+
+To look up whether a file's SHA-256 fingerprint is on record:
+
+```sh
+curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
+```
+
+```json
+{
+  "sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+  "found": false
+}
+```
 
 ## Private
 
