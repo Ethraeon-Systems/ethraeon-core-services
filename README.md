@@ -1,70 +1,53 @@
-# ETHRAEON CORE SERVICES
+# ETHRAEON core services
 
-A public service layer.
+ETHRAEON is a native AI platform offering enterprise software, agentic solutions and distributed compute for intelligent systems. Its shared constitutional architecture amplifies human ingenuity and creativity.
 
-Edition ETH_10, updated 2026-12-23. 79 technical specifications, 79 provisional applications, 10 families.
+This repository sets out the public scope of the core services in [`PUBLIC_SERVICE_SCOPE.yaml`](PUBLIC_SERVICE_SCOPE.yaml). No service code is published here yet.
 
-## ETHRAEON Systems
-
-API contracts, SDK interfaces, public orchestration scaffolds and observability templates.
-
-ETHRAEON is a native AI platform offering enterprise software, agentic solutions and distributed compute for intelligent systems at scale. Its shared architecture amplifies human ingenuity and creativity.
-
-## Flexible Delivery Models
-
-We provide software subscriptions, system licensing, and custom co-developed solutions tailored to your needs.
-
-## Core Capabilities and Features
-
-**Multi-Agent Orchestrator:** Efficiently delegates tasks and maintains context flow across autonomous agents.
-
-**Compliance Engine:** Validates outputs against your specified regulatory standards and internal governance policies.
-
-**VividForge for Creators:** Powers creative workflows with dedicated production tools, world-building engines, and original game and film development.
-
-## Deployment and Enterprise Integration
-
-Deploy ETHRAEON within our cloud, on-premises, or inside air-gapped environments.
-We offer complete white-label software, enterprise integration, and specialized cloud engineering.
-
-## Get Started
-
-Schedule a briefing to discuss your build and deployment requirements at [ethraeon.ai](https://ethraeon.ai/).
-contact@ethraeon.systems
-
-## What you may find here
-
-`PUBLIC_SERVICE_SCOPE.yaml` sets the four service domains and the platform targets. Service code is added here component by component, each after clearance for public release.
-
-| Service domain | Coverage |
+| Service domain | Planned contents |
 |---|---|
 | `api_contracts` | request and response schemas, interface definitions |
 | `sdk_interfaces` | SDK adapters for integrators |
 | `worker_orchestration_public` | public orchestration scaffolds |
 | `observability_templates` | CI/CD and monitoring templates |
 
-Platforms: web, iOS, Android, macOS, Windows, Linux, SaaS.
+Platform targets: web, iOS, Android, macOS, Windows, Linux and SaaS.
 
-## Private
+## Interfaces
 
-Protected internals, private operational records and patent material.
+The developer page at [ethraeon.ai/developer](https://ethraeon.ai/developer/) lists the service status, evidence lookup, product status, chat and image requests. Chat and image requests take an API key, issued in the ETHRAEON account after payment.
 
-## Key repos
+To look up whether a file's SHA-256 fingerprint is on record:
 
-- Application Repo: `Ethraeon-Systems/ethraeon-canonical-app`
-- Master repository of system specifications: `Ethraeon-Systems/ethraeon-master-repo-ecosystems`
-- [Ethraeon-Systems/.github](https://github.com/Ethraeon-Systems/.github): organization profile repository
-- [Ethraeon-Systems](https://github.com/Ethraeon-Systems): organization
-- Apex home: https://ethraeon.ai/
-- Enterprise Open Source portal: https://github.com/enterprises/ethraeon-systems
+```sh
+curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
+```
 
-## Intellectual property (IP)
+```json
+{
+  "sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+  "found": false
+}
+```
 
-79 provisional applications, 79 technical specifications, ten portfolio families.
+`found` is `false` here because no record holds the fingerprint of the word `hello`.
+
+## Products
+
+- [Multi-Agent Orchestrator](https://verify.ethraeon.ai/products/multi-agent-orchestrator/): Run one job across several AI agents and say yes or no to the risky steps yourself.
+- [Compliance Engine](https://verify.ethraeon.ai/products/compliance-engine/): See which rules you still have no proof for.
+- [VividForge](https://verify.ethraeon.ai/vividforge/): Tools for studios that build the worlds of their games and films.
+- [All products](https://ethraeon.ai/products/) and [pricing](https://ethraeon.ai/pricing/)
+
+## Deployment and integration
+
+Installation on your own servers, including air-gapped deployments, white-label software, enterprise integration and cloud engineering are implementation work by agreement. [Request a briefing](https://ethraeon.ai/request-briefing/).
 
 ## Contact
 
-https://contact.ethraeon.ai/
+[contact.ethraeon.ai](https://contact.ethraeon.ai/)
+
+The application, the specifications, operational records and patent material are private. 79 technical specifications and 79 provisional applications in ten families.
 
 Copyright 2024-2026 ETHRAEON Systems.
 
