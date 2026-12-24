@@ -14,7 +14,7 @@ We provide software subscriptions, system licensing, and custom co-developed sol
 
 ## Core Capabilities and Features
 
-`Multi-Agent Orchestrator`: Efficiently delegates tasks and maintains context flow across autonomous agents.
+**Multi-Agent Orchestrator:** Efficiently delegates tasks and maintains context flow across autonomous agents.
 
 **Compliance Engine:** Validates outputs against your specified regulatory standards and internal governance policies.
 
