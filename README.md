@@ -2,7 +2,7 @@
 
 A public service layer.
 
-Edition ETH_10, updated 2026-12-24.
+Edition ETH_10, updated 2026-12-29.
 
 ## ETHRAEON Systems
 
@@ -14,7 +14,7 @@ We provide software subscriptions, system licensing, and custom co-developed sol
 
 ## Core Capabilities and Features
 
-**Multi-Agent Orchestrator:** Efficiently delegates tasks and maintains context flow across autonomous agents.
+**Multi-Agent Orchestrator:** Runs one job across several AI agents and asks for approval at the steps you choose.
 
 **Compliance Engine:** Validates outputs against your specified regulatory standards and internal governance policies.
 
@@ -27,8 +27,7 @@ We offer complete white-label software, enterprise integration, and specialized 
 
 ## Get Started
 
-Schedule a briefing to discuss your build and deployment requirements at [ethraeon.ai](https://ethraeon.ai/).
-contact@ethraeon.systems
+[Request a briefing](https://ethraeon.ai/request-briefing/) for build and deployment requirements. Products and prices: [ethraeon.ai/pricing](https://ethraeon.ai/pricing/).
 
 ## What you may find here
 
@@ -64,6 +63,14 @@ curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
 - [Ethraeon-Systems](https://github.com/Ethraeon-Systems): organization
 - Apex home: https://ethraeon.ai/
 - Enterprise Open Source portal: https://github.com/enterprises/ethraeon-systems
+
+## Legal and security
+
+- [License](https://github.com/Ethraeon-Systems/.github/blob/main/LICENSE)
+- [Security policy](https://github.com/Ethraeon-Systems/.github/blob/main/SECURITY.md)
+- [Service Level Agreement](https://ethraeon.ai/sla/)
+- [Terms of Service](https://ethraeon.ai/terms/)
+- [Privacy Policy](https://ethraeon.ai/privacy/)
 
 ## Intellectual property (IP)
 
