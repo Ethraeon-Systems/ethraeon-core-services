@@ -2,7 +2,7 @@
 
 A public service layer.
 
-Edition ETH_10, updated 2026-12-29.
+Edition ETH_10, updated 2026-12-30.
 
 ## ETHRAEON Systems
 
@@ -30,6 +30,8 @@ We offer complete white-label software, enterprise integration, and specialized 
 [Request a briefing](https://ethraeon.ai/request-briefing/) for build and deployment requirements. Products and prices: [ethraeon.ai/pricing](https://ethraeon.ai/pricing/).
 
 ## What you may find here
+
+Four files and no code: this README, `LICENSE`, `SECURITY.md` and the scope of the public services.
 
 `PUBLIC_SERVICE_SCOPE.yaml`
 
@@ -66,7 +68,7 @@ curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
 
 ## Legal and security
 
-- [License](https://github.com/Ethraeon-Systems/.github/blob/main/LICENSE)
+- [License](https://github.com/Ethraeon-Systems/.github/blob/main/LICENSE); the same text is in this repository as [`LICENSE`](LICENSE)
 - [Security policy](https://github.com/Ethraeon-Systems/.github/blob/main/SECURITY.md)
 - [Service Level Agreement](https://ethraeon.ai/sla/)
 - [Terms of Service](https://ethraeon.ai/terms/)
